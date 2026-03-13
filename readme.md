@@ -1,0 +1,12 @@
+CREATE FOLDER IN VSCODE
+DOWNLOAD PYTHON EXTENSION
+MAKE A FILE WITH NAME weather_scraper.py
+CSV FILE WILL GENERATE ITSELF
+
+OPEN TEMINAL AND DOWNLOAD THESE TWO :
+pip install requests
+pip install beautifulsoup4
+
+SAVE FILE AND WRITE :
+python weather_scraper.py 
+TO RUN THE PROJECT
